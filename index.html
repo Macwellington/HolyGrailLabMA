@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning Layout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <p>
+        This header uses the default static positioning. Because no position property is set, it stays in the normal document flow and appears where the browser naturally places it. Offset properties like top, left, right, and bottom do not affect this element, which is why its location is controlled only by margin and padding rather than displacement values.
+    </p>
+</header>
+
+<nav>
+    <p>
+        This navigation bar uses fixed positioning, which means it is positioned relative to the viewport instead of the page content. The top and left properties control its exact placement on the screen, and it does not scroll with the rest of the page. Because fixed elements are removed from normal document flow, other content does not shift to make room for it.
+    </p>
+</nav>
+
+<div class="articles">
+    <article>
+        <p>
+            This article uses relative positioning, which allows it to remain in the normal document flow while still being shifted using offset properties. The top value moves the article downward from where it would normally appear. The original space is preserved, which is why surrounding elements do not collapse into its original position.
+        </p>
+    </article>
+
+    <article>
+        <p>
+            This second article also uses relative positioning with the same offset behavior. The position property allows small adjustments without removing the element from the layout, making relative positioning useful for fine-tuning placement while keeping structural consistency.
+        </p>
+    </article>
+</div>
+
+<aside>
+    <p>
+        This aside uses absolute positioning, which removes it from the normal document flow. Because no positioned ancestor is defined, the aside is positioned relative to the viewport. The top, left, and right properties precisely control where the aside appears on the page, allowing it to overlap other content if needed.
+    </p>
+</aside>
+
+<footer>
+    <p>
+        The footer uses fixed positioning with a bottom offset of zero, which pins it to the bottom of the viewport. This ensures it remains visible at all times, even when the page is scrolled. Like other fixed elements, it does not affect the layout of surrounding content.
+    </p>
+</footer>
+
+</body>
+</html>
